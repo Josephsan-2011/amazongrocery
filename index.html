@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Myanmar Market - Authentic Burmese Grocery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background particles -->
+    <div class="bg-particles" id="particles"></div>
+
+    <!-- Amazon-style Header -->
+    <header class="amazon-header">
+        <div class="header-top">
+            <div class="logo-section">
+                <a href="#" class="amazon-logo">🇲🇲 Golden Myanmar</a>
+                <span class="tagline">.com</span>
+            </div>
+            
+            <div class="delivery-location">
+                <div class="location-icon">📍</div>
+                <div class="location-text">
+                    <span class="deliver-to">Deliver to</span>
+                    <span class="location-name">San Francisco 94103</span>
+                </div>
+            </div>
+            
+            <div class="search-section">
+                <select class="search-category">
+                    <option>All</option>
+                    <option>Rice & Grains</option>
+                    <option>Spices</option>
+                    <option>Noodles</option>
+                    <option>Sauces</option>
+                </select>
+                <input type="text" class="search-input" placeholder="Search Myanmar groceries">
+                <button class="search-btn">🔍</button>
+            </div>
+            
+            <div class="header-nav">
+                <div class="nav-item">
+                    <span class="nav-line1">Hello, sign in</span>
+                    <span class="nav-line2">Account & Lists</span>
+                </div>
+                <div class="nav-item">
+                    <span class="nav-line1">Returns</span>
+                    <span class="nav-line2">& Orders</span>
+                </div>
+                <div class="nav-item cart-section">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                    <span class="cart-text">Cart</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header-nav-bar">
+            <div class="nav-left">
+                <button class="nav-all">☰ All</button>
+                <a href="#deals">Today's Deals</a>
+                <a href="#fresh">Fresh</a>
+                <a href="#spices">Spices</a>
+                <a href="#rice">Rice & Grains</a>
+                <a href="#noodles">Noodles</a>
+                <a href="#sauces">Sauces</a>
+            </div>
+            <div class="nav-right">
+                <span class="prime-banner">🚚 FREE delivery on orders over $35</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <div class="amazon-main">
+        <!-- Hero Banner -->
+        <div class="hero-banner">
+            <div class="banner-content">
+                <h2>Authentic Myanmar Groceries delivered to your door</h2>
+                <p>Shop thousands of products from Myanmar - Rice, Spices, Noodles & More</p>
+                <button class="shop-now-btn">Shop now</button>
+            </div>
+            <div class="banner-image">
+                <div class="food-icons">🍚 🌶️ 🍜 🥥 🍵</div>
+            </div>
+        </div>
+
+        <!-- Today's Deals -->
+        <section class="deals-section" id="deals">
+            <h2 class="section-header">Today's Deals</h2>
+            <div class="deals-grid">
+                <div class="deal-card">
+                    <div class="deal-badge">30% off</div>
+                    <div class="product-image">🍚</div>
+                    <h3>Premium Jasmine Rice 5lb</h3>
+                    <div class="price-section">
+                        <span class="current-price">$8.99</span>
+                        <span class="original-price">$12.99</span>
+                    </div>
+                    <div class="rating">⭐⭐⭐⭐⭐ (247)</div>
+                    <button class="add-to-cart-btn" data-product="jasmine-rice" data-price="8.99">Add to Cart</button>
+                </div>
+                
+                <div class="deal-card">
+                    <div class="deal-badge">25% off</div>
+                    <div class="product-image">🌶️</div>
+                    <h3>Myanmar Curry Powder</h3>
+                    <div class="price-section">
+                        <span class="current-price">$5.24</span>
+                        <span class="original-price">$6.99</span>
+                    </div>
+                    <div class="rating">⭐⭐⭐⭐⭐ (189)</div>
+                    <button class="add-to-cart-btn" data-product="curry-powder" data-price="5.24">Add to Cart</button>
+                </div>
+                
+                <div class="deal-card">
+                    <div class="deal-badge">20% off</div>
+                    <div class="product-image">🐟</div>
+                    <h3>Premium Fish Sauce</h3>
+                    <div class="price-section">
+                        <span class="current-price">$7.19</span>
+                        <span class="original-price">$8.99</span>
+                    </div>
+                    <div class="rating">⭐⭐⭐⭐⭐ (156)</div>
+                    <button class="add-to-cart-btn" data-product="fish-sauce" data-price="7.19">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section">
+            <h2 class="section-header">Shop by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">🍚</div>
+                    <h3>Rice & Grains</h3>
+                    <p>Shop all rice varieties</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">🌶️</div>
+                    <h3>Spices & Seasonings</h3>
+                    <p>Authentic Myanmar spices</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">🍜</div>
+                    <h3>Noodles & Pasta</h3>
+                    <p>Fresh and dried noodles</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">🥫</div>
+                    <h3>Sauces & Condiments</h3>
+                    <p>Essential cooking sauces</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Sellers -->
+        <section class="products-section" id="products">
+            <h2 class="section-header">Best Sellers in Myanmar Groceries</h2>
+            <div class="products-grid">
+                <div class="product-item" data-product="jasmine-rice" data-price="12.99">
+                    <div class="product-image">🍚</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Golden Phoenix Jasmine Rice, 5 lb bag</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="review-count">1,247</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$12<sup>99</sup></span>
+                            <span class="shipping">FREE delivery Thu, Dec 21</span>
+                        </div>
+                        <div class="prime-badge">🚚 Prime</div>
+                        <button class="add-to-cart-amazon" data-product="jasmine-rice" data-price="12.99">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-item" data-product="fish-sauce" data-price="8.99">
+                    <div class="product-image">🐟</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Red Boat Premium Fish Sauce, 17 oz</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="review-count">856</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$8<sup>99</sup></span>
+                            <span class="shipping">FREE delivery Thu, Dec 21</span>
+                        </div>
+                        <div class="prime-badge">🚚 Prime</div>
+                        <button class="add-to-cart-amazon" data-product="fish-sauce" data-price="8.99">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-item" data-product="curry-powder" data-price="6.99">
+                    <div class="product-image">🌶️</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Myanmar Traditional Curry Powder Mix, 4 oz</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="review-count">623</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$6<sup>99</sup></span>
+                            <span class="shipping">FREE delivery Thu, Dec 21</span>
+                        </div>
+                        <div class="prime-badge">🚚 Prime</div>
+                        <button class="add-to-cart-amazon" data-product="curry-powder" data-price="6.99">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-item" data-product="rice-noodles" data-price="4.99">
+                    <div class="product-image">🍜</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Fresh Rice Noodles for Mohinga, 1 lb</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="review-count">445</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$4<sup>99</sup></span>
+                            <span class="shipping">FREE delivery Thu, Dec 21</span>
+                        </div>
+                        <div class="prime-badge">🚚 Prime</div>
+                        <button class="add-to-cart-amazon" data-product="rice-noodles" data-price="4.99">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-item" data-product="coconut-milk" data-price="3.99">
+                    <div class="product-image">🥥</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Thick Coconut Milk, 13.5 oz can</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="review-count">789</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$3<sup>99</sup></span>
+                            <span class="shipping">FREE delivery Thu, Dec 21</span>
+                        </div>
+                        <div class="prime-badge">🚚 Prime</div>
+                        <button class="add-to-cart-amazon" data-product="coconut-milk" data-price="3.99">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-item" data-product="myanmar-tea" data-price="15.99">
+                    <div class="product-image">🍵</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Premium Myanmar Tea Leaves, 8 oz</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="review-count">334</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$15<sup>99</sup></span>
+                            <span class="shipping">FREE delivery Thu, Dec 21</span>
+                        </div>
+                        <div class="prime-badge">🚚 Prime</div>
+                        <button class="add-to-cart-amazon" data-product="myanmar-tea" data-price="15.99">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Recommendations -->
+        <section class="recommendations-section">
+            <h2 class="section-header">Customers who bought this item also bought</h2>
+            <div class="recommendations-grid">
+                <div class="recommendation-item">
+                    <div class="product-image">🧄</div>
+                    <h4>Dried Garlic Flakes</h4>
+                    <div class="rating">⭐⭐⭐⭐⭐ (156)</div>
+                    <span class="price">$4.99</span>
+                </div>
+                <div class="recommendation-item">
+                    <div class="product-image">🧅</div>
+                    <h4>Fried Onions</h4>
+                    <div class="rating">⭐⭐⭐⭐⭐ (203)</div>
+                    <span class="price">$6.49</span>
+                </div>
+                <div class="recommendation-item">
+                    <div class="product-image">🥜</div>
+                    <h4>Roasted Peanuts</h4>
+                    <div class="rating">⭐⭐⭐⭐⭐ (89)</div>
+                    <span class="price">$3.99</span>
+                </div>
+                <div class="recommendation-item">
+                    <div class="product-image">🌿</div>
+                    <h4>Lemongrass Paste</h4>
+                    <div class="rating">⭐⭐⭐⭐⭐ (124)</div>
+                    <span class="price">$5.99</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Amazon-style Footer -->
+    <footer class="amazon-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Get to Know Us</h4>
+                <ul>
+                    <li><a href="#">About Golden Myanmar</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press Releases</a></li>
+                    <li><a href="#">Myanmar Community</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Make Money with Us</h4>
+                <ul>
+                    <li><a href="#">Sell products on Golden Myanmar</a></li>
+                    <li><a href="#">Become an Affiliate</a></li>
+                    <li><a href="#">Advertise Your Products</a></li>
+                    <li><a href="#">Self-Publish with Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Payment Products</h4>
+                <ul>
+                    <li><a href="#">Golden Myanmar Business Card</a></li>
+                    <li><a href="#">Shop with Points</a></li>
+                    <li><a href="#">Reload Your Balance</a></li>
+                    <li><a href="#">Currency Converter</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Let Us Help You</h4>
+                <ul>
+                    <li><a href="#">Myanmar Prime</a></li>
+                    <li><a href="#">Your Account</a></li>
+                    <li><a href="#">Your Orders</a></li>
+                    <li><a href="#">Shipping Rates & Policies</a></li>
+                    <li><a href="#">Returns & Replacements</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-logo">🇲🇲 Golden Myanmar.com</div>
+            <div class="footer-links">
+                <a href="#">Conditions of Use</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Interest-Based Ads</a>
+            </div>
+            <div class="footer-copyright">
+                © 1996-2024, GoldenMyanmar.com, Inc. or its affiliates
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
